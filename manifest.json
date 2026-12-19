@@ -1,0 +1,37 @@
+{
+  "slug": "amazon-white-background-batcher",
+  "product_name": "Zanpath Amazon White Background Studio",
+  "product_name_zh": "Zanpath 亚马逊纯白底主图批量工作室",
+  "category": "Image / Amazon FBA",
+  "version": "1.1.0",
+  "exe_name": "ZanpathWhiteBgStudio.exe",
+  "exe_size_bytes": 18537148,
+  "exe_size_mb": 17.68,
+  "exe_sha256": "120D07735F5B0EBDB0DE70576EA63C7C57E8947BCE6E489ECA327D05E07F09EC",
+  "r2_download_url": "https://dl.zanpath.com/tools/amazon-white-background-batcher/ZanpathWhiteBgStudio.exe",
+  "pricing": {
+    "one_time_usd": 39.0,
+    "monthly_usd": 14.9,
+    "trial": "3 full-featured free runs; 4th run unlocks in-app via Zanpath Tools Pro Pass License Key"
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "fr",
+    "de",
+    "it",
+    "id",
+    "ja",
+    "ko"
+  ],
+  "install_note": "No installation required — double-click to run",
+  "topics": [
+    "white-background",
+    "amazon-fba",
+    "batch-image-processing",
+    "ecommerce-tools",
+    "windows-portable",
+    "offline-tool"
+  ]
+}
